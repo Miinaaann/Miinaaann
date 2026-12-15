@@ -12,12 +12,11 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 
 | Project | Domain | Key Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **Edge AI Smart Door Lock** | Edge AI + Hardware | ESP32-S3 CAM (OV3660), On-Device Face Recognition, Light Sleep, Telegram Alerts, EasyEDA | [`esp32s3-ai-smart-door-lock`](https://github.com/<your-username>/esp32s3-ai-smart-door-lock) |
-| **ASCON-128 Biomedical IoT** | IoT Security + MicroPython | ESP32-S3, NIST ASCON-128 AEAD, MAX30102, SH1107 OLED, TLS MQTT, ThingSpeak | [`esp32s3-ascon128-biomedical-iot`](https://github.com/<your-username>/esp32s3-ascon128-biomedical-iot) |
-| **Multi-Node IoT Platform & HTTPS OTA** | Firmware & Cloud Ops | XIAO ESP32-S3, BMP280, TLS MQTT (`8883`), HTTPS OTA (`v1.0.0 -> v1.1.0`), ECA Rules | [`xiao-esp32s3-iot-platform-ota`](https://github.com/<your-username>/xiao-esp32s3-iot-platform-ota) |
-| **Brushed Micro-Quadcopter & BMI160 Driver** | Hardware, PCB & Robotics | XIAO ESP32-S3, Register-Level BMI160 I2C + `INT1`, 4x AO3404 MOSFET, EasyEDA | [`xiao-esp32s3-brushed-drone`](https://github.com/<your-username>/xiao-esp32s3-brushed-drone) |
-| **EfficientViT-M0 + LiDAR Cross-Attention** | Edge Computer Vision | PyTorch, EfficientViT-M0, Velodyne LiDAR, Zero-Gate, CIoU Loss, KITTI (`54.3 FPS`) | [`efficientvit-lidar-cross-attention-kitti`](https://github.com/<your-username>/efficientvit-lidar-cross-attention-kitti) |
-| **Containerized IoT Data Stack** | IoT Data Engineering | Docker Compose, MongoDB 7.0, MySQL 8.0, Python Telemetry & Alert Simulator | [`iot-data-pipeline-docker`](https://github.com/<your-username>/iot-data-pipeline-docker) |
+| **Edge AI Smart Door Lock** | Edge AI + Hardware | ESP32-S3 CAM (OV3660), On-Device Face Recognition, Light Sleep, Telegram Alerts, EasyEDA | [`Miinaaann/esp32s3-ai-smart-door-lock`](https://github.com/Miinaaann/esp32s3-ai-smart-door-lock) |
+| **ASCON-128 Biomedical IoT** *(Team Collaboration)* | IoT Security + MicroPython | ESP32-S3, NIST ASCON-128 AEAD, MAX30102, SH1107 OLED, TLS MQTT, ThingSpeak | [`Zxaviers/iot-ascon-max30102`](https://github.com/Zxaviers/iot-ascon-max30102) |
+| **Multi-Node IoT Platform & HTTPS OTA** | Firmware & Cloud Ops | XIAO ESP32-S3, BMP280, TLS MQTT (`8883`), HTTPS OTA (`v1.0.0 -> v1.1.0`), ECA Rules | [`Miinaaann/xiao-esp32s3-iot-platform-ota`](https://github.com/Miinaaann/xiao-esp32s3-iot-platform-ota) |
+| **EfficientViT-M0 + LiDAR Cross-Attention** | Edge Computer Vision | PyTorch, EfficientViT-M0, Velodyne LiDAR, Zero-Gate, CIoU Loss, KITTI (`54.3 FPS`) | [`Miinaaann/efficientvit-lidar-cross-attention-kitti`](https://github.com/Miinaaann/efficientvit-lidar-cross-attention-kitti) |
+| **Containerized IoT Data Stack** | IoT Data Engineering | Docker Compose, MongoDB 7.0, MySQL 8.0, Python Telemetry & Alert Simulator | [`Miinaaann/iot-data-pipeline-docker`](https://github.com/Miinaaann/iot-data-pipeline-docker) |
 
 ---
 
