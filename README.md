@@ -52,4 +52,5 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 ## Connect
 
 - **LinkedIn**: [linkedin.com/in/muhammad-minanur](https://www.linkedin.com/in/muhammad-minanur)
+- **Instagram**: [instagram.com/miinaaann](https://www.instagram.com/miinaaann)
 - **Email**: [minanmuhammad3@gmail.com](mailto:minanmuhammad3@gmail.com)
