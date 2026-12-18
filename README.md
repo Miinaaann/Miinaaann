@@ -12,6 +12,7 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 
 | Project | Domain | Key Stack | Repository |
 | :--- | :--- | :--- | :--- |
+| **XIAO ESP32-S3 ESP-Drone (BMI160)** | Flight Control + RTOS | Seeed XIAO ESP32-S3, ESP-IDF, Bosch BMI160 IMU, 4x AO3404 25 kHz PWM, Crazyflie CRTP | [`Miinaaann/xiao-esp32s3-esp-drone-bmi160`](https://github.com/Miinaaann/xiao-esp32s3-esp-drone-bmi160) |
 | **Edge AI Smart Door Lock** | Edge AI + Hardware | ESP32-S3 CAM (OV3660), On-Device Face Recognition, Light Sleep, Telegram Alerts, EasyEDA | [`Miinaaann/esp32s3-ai-smart-door-lock`](https://github.com/Miinaaann/esp32s3-ai-smart-door-lock) |
 | **ASCON-128 Biomedical IoT** *(Team Collaboration)* | IoT Security + MicroPython | ESP32-S3, NIST ASCON-128 AEAD, MAX30102, SH1107 OLED, TLS MQTT, ThingSpeak | [`Zxaviers/iot-ascon-max30102`](https://github.com/Zxaviers/iot-ascon-max30102) |
 | **Multi-Node IoT Platform & HTTPS OTA** | Firmware & Cloud Ops | XIAO ESP32-S3, BMP280, TLS MQTT (`8883`), HTTPS OTA (`v1.0.0 -> v1.1.0`), ECA Rules | [`Miinaaann/xiao-esp32s3-iot-platform-ota`](https://github.com/Miinaaann/xiao-esp32s3-iot-platform-ota) |
@@ -26,6 +27,7 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
