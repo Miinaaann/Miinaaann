@@ -18,6 +18,9 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 | **Multi-Node IoT Platform & HTTPS OTA** | Firmware & Cloud Ops | XIAO ESP32-S3, BMP280, TLS MQTT (`8883`), HTTPS OTA (`v1.0.0 -> v1.1.0`), ECA Rules | [`Miinaaann/xiao-esp32s3-iot-platform-ota`](https://github.com/Miinaaann/xiao-esp32s3-iot-platform-ota) |
 | **EfficientViT-M0 + LiDAR Cross-Attention** | Edge Computer Vision | PyTorch, EfficientViT-M0, Velodyne LiDAR, Zero-Gate, CIoU Loss, KITTI (`54.3 FPS`) | [`Miinaaann/efficientvit-lidar-cross-attention-kitti`](https://github.com/Miinaaann/efficientvit-lidar-cross-attention-kitti) |
 | **Containerized IoT Data Stack** | IoT Data Engineering | Docker Compose, MongoDB 7.0, MySQL 8.0, Python Telemetry & Alert Simulator | [`Miinaaann/iot-data-pipeline-docker`](https://github.com/Miinaaann/iot-data-pipeline-docker) |
+| **Smart Power System MBSE (System Composer)** | Systems Engineering | MATLAB R2026a, System Composer, Requirements Toolbox, 54 SR/TC (0 Orphan), ESP32-S3 | [`Miinaaann/matlab-mbse-smart-power-system`](https://github.com/Miinaaann/matlab-mbse-smart-power-system) |
+| **HVAC Data-Driven Control (MPC, Safe RL, ESC)** | Control & Automation | Pure MATLAB, Constrained QP-MPC, Safe Actor-Critic RBF RL, Model-Free ESC | [`Miinaaann/hvac-data-driven-control-matlab`](https://github.com/Miinaaann/hvac-data-driven-control-matlab) |
+| **CUDA 2D Heat Diffusion (CPU vs GPU)** | GPU & HPC | CUDA C++, NVIDIA L4 (SM 8.9), 5-Point Stencil, Global vs Shared Memory (`222x` Speedup) | [`Miinaaann/cuda-2d-heat-diffusion`](https://github.com/Miinaaann/cuda-2d-heat-diffusion) |
 
 ---
 
@@ -36,6 +39,7 @@ Focused on **AIoT (Artificial Intelligence of Things), Embedded Systems, Edge AI
 **AI, Data & Infrastructure**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
